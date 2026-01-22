@@ -1,0 +1,25 @@
+sceneSetups:
+- path: Assets/Scenes/SampleScene.unity
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
+- path: Assets/LowPolyFPSLite/Scenes/LowPolyFPS_Lite_Demo.unity
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
+- path: Assets/Advance Studios/Medieval Castle/Scenes/Demo.unity
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
+- path: Assets/VanillaArt_MeadevilPack_FREE/Scenes/PresentationScene.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0
+- path: Assets/Phoenix3D/P3D_Wallpaper_Carpet_and_CurtainFabric_Materials_Pack/Scenes/P3D_Wallpaper_Carpet_and_CurtainFabric_Materials_Pack.unity
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
+- path: Assets/CartoonLowPolyCityLite/Scenes/CartoonLowPolyCityLite_01.unity
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
